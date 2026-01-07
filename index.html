@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -9,13 +9,32 @@
   </head>
 
   <body>
-    <div id="root">
-    </div>
+    <div id="root"></div>
+
+    <template id="episode-template">
+      <article class="episode-card">
+        <h2 class="episode-title">Episode Name</h2>
+        <div class="episode-info">
+          <span class="season-number"></span>
+          <span class="episode-number"></span>
+          <span class="episode-code"></span>
+        </div>
+        <img class="episode-image" src="" alt="" />
+        <div class="episode-summary"></div>
+      </article>
+    </template>
 
     <!-- Loads a provided function called getAllEpisodes() which returns all episodes -->
     <script src="episodes.js"></script>
 
     <!-- Loads YOUR javascript code -->
     <script src="script.js"></script>
+
+    <footer>
+      <p>
+        Episode data originally from 
+        <a href="https://www.tvmaze.com/" target="_blank" rel="noopener noreferrer">TVMaze.com</a>
+      </p>
+    </footer>
   </body>
 </html>
