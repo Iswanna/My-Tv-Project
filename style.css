@@ -15,3 +15,14 @@ body {
   color: #333; /* Dark gray text for readability */
   padding: 20px; /* Space around page edges */
 }
+
+/* ===== EPISODE COUNT DISPLAY ===== */
+
+/* Styles for the "Got X episode(s)" text at top of page */
+#episode-count {
+  text-align: center; /* Center the text */
+  font-size: 1.2rem; /* Slightly larger than normal text */
+  font-weight: bold; /* Make it stand out */
+  color: #d32f2f; /* Red color as required */
+  margin-bottom: 20px; /* Space below before episode cards */
+}
