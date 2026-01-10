@@ -139,3 +139,23 @@ footer a {
 footer a:hover {
   text-decoration: underline;
 }
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Adjustments for tablets and mobile devices */
+@media (max-width: 768px) {
+  /* Stack cards in single column on small screens */
+  #root {
+    grid-template-columns: 1fr; /* One column only */
+  }
+
+  /* Slightly smaller title on mobile */
+  .episode-title {
+    font-size: 1.1rem;
+  }
+
+  /* Smaller episode count text on mobile */
+  #episode-count {
+    font-size: 1rem;
+  }
+}
