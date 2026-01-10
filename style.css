@@ -128,3 +128,14 @@ footer {
   color: white; /* White text */
   border-radius: 8px; /* Rounded corners */
 }
+
+/* TVMaze link styling */
+footer a {
+  color: #64b5f6; /* Light blue for links */
+  text-decoration: none; /* Remove underline */
+}
+
+/* Add underline when hovering over link */
+footer a:hover {
+  text-decoration: underline;
+}
