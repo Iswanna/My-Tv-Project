@@ -1,3 +1,17 @@
-#root {
-  color: red;
+/* ===== RESET & BASE STYLES ===== */
+
+/* Remove default browser margins and padding, use border-box for easier sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Width/height includes padding and border */
+}
+
+/* Set default font, background, and spacing for entire page */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6; /* Comfortable reading spacing between lines */
+  background-color: #f4f4f4; /* Light gray background */
+  color: #333; /* Dark gray text for readability */
+  padding: 20px; /* Space around page edges */
 }
