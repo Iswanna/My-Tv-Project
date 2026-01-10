@@ -32,10 +32,30 @@ body {
 /* Grid layout for displaying episode cards */
 #root {
   display: grid; /* Use CSS Grid for layout */
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   /* Create columns: minimum 300px wide, fill available space, responsive */
   gap: 20px; /* Space between cards */
   max-width: 1200px; /* Don't let container get too wide */
   margin: 0 auto; /* Center the grid on page */
 }
+
+/* ===== INDIVIDUAL EPISODE CARD ===== */
+
+/* Container for each episode's information */
+.episode-card {
+  background: white; /* White background for cards */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  overflow: hidden; /* Clip content to rounded corners */
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s; /* Smooth animation for hover */
+}
+
+/* Lift card slightly when mouse hovers over it */
+.episode-card:hover {
+  transform: translateY(-5px); /* Move card up 5px */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
 
