@@ -12,7 +12,7 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.6; /* Comfortable reading spacing between lines */
   background-color: #f4f4f4; /* Light gray background */
-  color: #333; /* Dark gray text for readability */
+  color: #1a1a1a; /* Darker text for better contrast (was #333) */
   padding: 20px; /* Space around page edges */
 }
 
@@ -23,7 +23,7 @@ body {
   text-align: center; /* Center the text */
   font-size: 1.2rem; /* Slightly larger than normal text */
   font-weight: bold; /* Make it stand out */
-  color: #d32f2f; /* Red color as required */
+  color: #c62828; /* Darker red for better contrast (was #d32f2f) */
   margin-bottom: 20px; /* Space below before episode cards */
 }
 
@@ -79,19 +79,19 @@ body {
   gap: 15px; /* Space between info items */
   flex-wrap: wrap; /* Allow items to wrap on small screens */
   font-size: 0.9rem; /* Slightly smaller text */
-  color: #555; /* Medium gray text */
+  color: #2c2c2c; /* Darker gray for better contrast (was #555) */
 }
 
 /* Episode code (e.g., S01E05) - make it stand out */
 .episode-code {
   font-weight: bold; /* Make text bold */
-  color: #1976d2; /* Match title blue color */
+  color: #1565c0; /* Darker blue for better contrast (was #1976d2) */
 }
 
 /* Season and episode number text styling */
 .season-number,
 .episode-number {
-  color: #666; /* Slightly lighter gray */
+  color: #424242; /* Darker gray for better contrast (was #666) */
 }
 
 /* ===== EPISODE IMAGE ===== */
@@ -131,12 +131,13 @@ footer {
 
 /* TVMaze link styling */
 footer a {
-  color: #64b5f6; /* Light blue for links */
-  text-decoration: none; /* Remove underline */
+  color: #42a5f5; /* Lighter blue for better contrast on dark background (was #64b5f6) */
+  text-decoration: underline; /* Always underline links for accessibility */
 }
 
-/* Add underline when hovering over link */
+/* Add different style when hovering over link */
 footer a:hover {
+  color: #90caf9; /* Even lighter on hover */
   text-decoration: underline;
 }
 
