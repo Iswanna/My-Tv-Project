@@ -116,3 +116,15 @@ body {
 .episode-summary p {
   margin-bottom: 10px;
 }
+
+/* ===== FOOTER ===== */
+
+/* Footer with TVMaze attribution */
+footer {
+  text-align: center; /* Center the text */
+  margin-top: 40px; /* Space above footer */
+  padding: 20px; /* Space inside footer */
+  background-color: #333; /* Dark gray background */
+  color: white; /* White text */
+  border-radius: 8px; /* Rounded corners */
+}
