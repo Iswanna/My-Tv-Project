@@ -58,4 +58,61 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
 }
 
+/* ===== EPISODE TITLE ===== */
 
+/* Episode name heading */
+.episode-title {
+  font-size: 1.25rem; /* Slightly larger than body text */
+  padding: 15px; /* Space inside the title area */
+  background-color: #1976d2; /* Blue background */
+  color: white; /* White text for contrast */
+  margin: 0; /* Remove default heading margin */
+}
+
+/* ===== EPISODE INFORMATION BAR ===== */
+
+/* Container for season, episode, and code information */
+.episode-info {
+  padding: 10px 15px; /* Space inside the info bar */
+  background-color: #f9f9f9; /* Very light gray background */
+  display: flex; /* Use flexbox for layout */
+  gap: 15px; /* Space between info items */
+  flex-wrap: wrap; /* Allow items to wrap on small screens */
+  font-size: 0.9rem; /* Slightly smaller text */
+  color: #555; /* Medium gray text */
+}
+
+/* Episode code (e.g., S01E05) - make it stand out */
+.episode-code {
+  font-weight: bold; /* Make text bold */
+  color: #1976d2; /* Match title blue color */
+}
+
+/* Season and episode number text styling */
+.season-number,
+.episode-number {
+  color: #666; /* Slightly lighter gray */
+}
+
+/* ===== EPISODE IMAGE ===== */
+
+/* Episode thumbnail/screenshot */
+.episode-image {
+  width: 100%; /* Fill card width */
+  height: auto; /* Maintain aspect ratio */
+  display: block; /* Remove extra space below image */
+}
+
+/* ===== EPISODE SUMMARY ===== */
+
+/* Container for episode description text */
+.episode-summary {
+  padding: 15px; /* Space around summary text */
+  font-size: 0.95rem; /* Slightly smaller than body text */
+  line-height: 1.5; /* Comfortable reading spacing */
+}
+
+/* Space between paragraphs in summary (if any) */
+.episode-summary p {
+  margin-bottom: 10px;
+}
