@@ -112,7 +112,7 @@ body {
 /* Container for episode description text */
 .episode-summary {
   padding: 15px; /* Space around summary text */
-  font-size: 1.2rem; /* Slightly smaller than body text */
+  font-size: 1.2rem; /* Larger than body text */
   line-height: 1.5; /* Comfortable reading spacing */
 }
 
