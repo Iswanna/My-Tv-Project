@@ -26,3 +26,16 @@ body {
   color: #d32f2f; /* Red color as required */
   margin-bottom: 20px; /* Space below before episode cards */
 }
+
+/* ===== EPISODE CARDS CONTAINER ===== */
+
+/* Grid layout for displaying episode cards */
+#root {
+  display: grid; /* Use CSS Grid for layout */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+  /* Create columns: minimum 300px wide, fill available space, responsive */
+  gap: 20px; /* Space between cards */
+  max-width: 1200px; /* Don't let container get too wide */
+  margin: 0 auto; /* Center the grid on page */
+}
+
