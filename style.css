@@ -13,7 +13,7 @@ body {
   line-height: 1.6; /* Comfortable reading spacing between lines */
   background-color: #f4f4f4; /* Light gray background */
   color: #1a1a1a; /* Darker text for better contrast (was #333) */
-  padding: 20px; /* Space around page edges */
+  padding: 10px; /* Space around page edges */
 }
 
 /* ===== EPISODE COUNT DISPLAY ===== */
@@ -32,11 +32,11 @@ body {
 /* Grid layout for displaying episode cards */
 #root {
   display: grid; /* Use CSS Grid for layout */
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  /* Create columns: minimum 300px wide, fill available space, responsive */
+  grid-template-columns: repeat(3, 1fr); /* Exactly 3 equal columns */
   gap: 20px; /* Space between cards */
-  max-width: 1200px; /* Don't let container get too wide */
+  /*max-width: 1400px;  Don't let container get too wide */
   margin: 0 auto; /* Center the grid on page */
+
 }
 
 /* ===== INDIVIDUAL EPISODE CARD ===== */
@@ -50,6 +50,9 @@ body {
   transition:
     transform 0.2s,
     box-shadow 0.2s; /* Smooth animation for hover */
+  min-height: 600px; /* Set minimum height for cards */
+  display: flex; /* Use flexbox for card layout */
+  flex-direction: column; /* Stack content vertically */
 }
 
 /* Lift card slightly when mouse hovers over it */
@@ -98,9 +101,10 @@ body {
 
 /* Episode thumbnail/screenshot */
 .episode-image {
-  width: 100%; /* Fill card width */
+  width: 50%; /* 50% of card width */
   height: auto; /* Maintain aspect ratio */
   display: block; /* Remove extra space below image */
+  margin: 0 auto; /* Center the image horizontally */
 }
 
 /* ===== EPISODE SUMMARY ===== */
@@ -108,7 +112,7 @@ body {
 /* Container for episode description text */
 .episode-summary {
   padding: 15px; /* Space around summary text */
-  font-size: 0.95rem; /* Slightly smaller than body text */
+  font-size: 1.2rem; /* Slightly smaller than body text */
   line-height: 1.5; /* Comfortable reading spacing */
 }
 
@@ -147,7 +151,7 @@ footer a:hover {
 @media (max-width: 768px) {
   /* Stack cards in single column on small screens */
   #root {
-    grid-template-columns: 1fr; /* One column only */
+    grid-template-columns: 1fr; /* One column only on mobile */
   }
 
   /* Slightly smaller title on mobile */
@@ -158,5 +162,12 @@ footer a:hover {
   /* Smaller episode count text on mobile */
   #episode-count {
     font-size: 1rem;
+  }
+}
+
+/* Medium screens - 2 columns */
+@media (min-width: 769px) and (max-width: 1024px) {
+  #root {
+    grid-template-columns: repeat(2, 1fr); /* Two columns on tablets */
   }
 }
