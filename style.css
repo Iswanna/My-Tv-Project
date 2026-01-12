@@ -1,3 +1,173 @@
+/* ===== RESET & BASE STYLES ===== */
+
+/* Remove default browser margins and padding, use border-box for easier sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Width/height includes padding and border */
+}
+
+/* Set default font, background, and spacing for entire page */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6; /* Comfortable reading spacing between lines */
+  background-color: #f4f4f4; /* Light gray background */
+  color: #1a1a1a; /* Darker text for better contrast (was #333) */
+  padding: 10px; /* Space around page edges */
+}
+
+/* ===== EPISODE COUNT DISPLAY ===== */
+
+/* Styles for the "Got X episode(s)" text at top of page */
+#episode-count {
+  text-align: center; /* Center the text */
+  font-size: 1.2rem; /* Slightly larger than normal text */
+  font-weight: bold; /* Make it stand out */
+  color: #c62828; /* Darker red for better contrast (was #d32f2f) */
+  margin-bottom: 20px; /* Space below before episode cards */
+}
+
+/* ===== EPISODE CARDS CONTAINER ===== */
+
+/* Grid layout for displaying episode cards */
 #root {
-  color: red;
+  display: grid; /* Use CSS Grid for layout */
+  grid-template-columns: repeat(3, 1fr); /* Exactly 3 equal columns */
+  gap: 20px; /* Space between cards */
+  /*max-width: 1400px;  Don't let container get too wide */
+  margin: 0 auto; /* Center the grid on page */
+
+}
+
+/* ===== INDIVIDUAL EPISODE CARD ===== */
+
+/* Container for each episode's information */
+.episode-card {
+  background: white; /* White background for cards */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  overflow: hidden; /* Clip content to rounded corners */
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s; /* Smooth animation for hover */
+  min-height: 600px; /* Set minimum height for cards */
+  display: flex; /* Use flexbox for card layout */
+  flex-direction: column; /* Stack content vertically */
+}
+
+/* Lift card slightly when mouse hovers over it */
+.episode-card:hover {
+  transform: translateY(-5px); /* Move card up 5px */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+/* ===== EPISODE TITLE ===== */
+
+/* Episode name heading */
+.episode-title {
+  font-size: 1.25rem; /* Slightly larger than body text */
+  padding: 15px; /* Space inside the title area */
+  background-color: #1976d2; /* Blue background */
+  color: white; /* White text for contrast */
+  margin: 0; /* Remove default heading margin */
+}
+
+/* ===== EPISODE INFORMATION BAR ===== */
+
+/* Container for season, episode, and code information */
+.episode-info {
+  padding: 10px 15px; /* Space inside the info bar */
+  background-color: #f9f9f9; /* Very light gray background */
+  display: flex; /* Use flexbox for layout */
+  gap: 15px; /* Space between info items */
+  flex-wrap: wrap; /* Allow items to wrap on small screens */
+  font-size: 0.9rem; /* Slightly smaller text */
+  color: #2c2c2c; /* Darker gray for better contrast (was #555) */
+}
+
+/* Episode code (e.g., S01E05) - make it stand out */
+.episode-code {
+  font-weight: bold; /* Make text bold */
+  color: #1565c0; /* Darker blue for better contrast (was #1976d2) */
+}
+
+/* Season and episode number text styling */
+.season-number,
+.episode-number {
+  color: #424242; /* Darker gray for better contrast (was #666) */
+}
+
+/* ===== EPISODE IMAGE ===== */
+
+/* Episode thumbnail/screenshot */
+.episode-image {
+  width: 50%; /* 50% of card width */
+  height: auto; /* Maintain aspect ratio */
+  display: block; /* Remove extra space below image */
+  margin: 0 auto; /* Center the image horizontally */
+}
+
+/* ===== EPISODE SUMMARY ===== */
+
+/* Container for episode description text */
+.episode-summary {
+  padding: 15px; /* Space around summary text */
+  font-size: 1.2rem; /* Larger than body text */
+  line-height: 1.5; /* Comfortable reading spacing */
+}
+
+/* Space between paragraphs in summary (if any) */
+.episode-summary p {
+  margin-bottom: 10px;
+}
+
+/* ===== FOOTER ===== */
+
+/* Footer with TVMaze attribution */
+footer {
+  text-align: center; /* Center the text */
+  margin-top: 40px; /* Space above footer */
+  padding: 20px; /* Space inside footer */
+  background-color: #333; /* Dark gray background */
+  color: white; /* White text */
+  border-radius: 8px; /* Rounded corners */
+}
+
+/* TVMaze link styling */
+footer a {
+  color: #42a5f5; /* Lighter blue for better contrast on dark background (was #64b5f6) */
+  text-decoration: underline; /* Always underline links for accessibility */
+}
+
+/* Add different style when hovering over link */
+footer a:hover {
+  color: #90caf9; /* Even lighter on hover */
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Adjustments for tablets and mobile devices */
+@media (max-width: 768px) {
+  /* Stack cards in single column on small screens */
+  #root {
+    grid-template-columns: 1fr; /* One column only on mobile */
+  }
+
+  /* Slightly smaller title on mobile */
+  .episode-title {
+    font-size: 1.1rem;
+  }
+
+  /* Smaller episode count text on mobile */
+  #episode-count {
+    font-size: 1rem;
+  }
+}
+
+/* Medium screens - 2 columns */
+@media (min-width: 769px) and (max-width: 1024px) {
+  #root {
+    grid-template-columns: repeat(2, 1fr); /* Two columns on tablets */
+  }
 }
